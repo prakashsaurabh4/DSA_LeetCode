@@ -1,4 +1,4 @@
-class Solution {
+class Solution { // TC 0(logn) SC 0(1)
     public int[] searchRange(int[] nums, int target) {
         int first = findFirst(nums, target);
         int last = findLast(nums, target);
