@@ -1,4 +1,4 @@
-class Solution {
+class Solution { // TC 0(n) SC O(1)
     public void rotate(int[] nums, int k) {
       int n = nums.length;
        k = k % n;
